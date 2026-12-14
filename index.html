@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <meta name="description" content="My Website: a welcome, a short introduction to frontend development, and a contact form.">
+  <title>My Website | Home</title>
+</head>
+<body>
+  <header>
+    <h1>My Website</h1>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="welcome-heading">
+      <h2 id="welcome-heading">Welcome</h2>
+      <p>Thanks for visiting my website.</p>
+      <img src="images/dark.jpg" alt="" width="200" height="200">
+    </section>
+
+    <section aria-labelledby="frontend-heading">
+      <h2 id="frontend-heading">Frontend Development</h2>
+      <p>Frontend development involves building the part of an application users interact with.</p>
+      <p>Things frontend developers learn:</p>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <p>Fields marked with <strong>*</strong> are required.</p>
+
+  
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>Your Details</legend>
+          <p>
+            <label for="name">Name *</label><br>
+            <input type="text" id="name" name="name" required minlength="2" maxlength="100" autocomplete="name">
+          </p>
+          <p>
+            <label for="email">Email *</label><br>
+            <input type="email" id="email" name="email" required maxlength="254" autocomplete="email">
+          </p>
+          <p>
+            <label for="phone">Phone (optional)</label><br>
+            <input type="tel" id="phone" name="phone" maxlength="20" autocomplete="tel">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Message</legend>
+          <p>
+            <label for="subject">Subject *</label><br>
+            <input type="text" id="subject" name="subject" required maxlength="120">
+          </p>
+          <p>
+            <label for="message">Message *</label><br>
+            <textarea id="message" name="message" rows="6" cols="50" required minlength="10" maxlength="1000"></textarea>
+          </p>
+        </fieldset>
+
+        <p><button type="submit">Send</button></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><small>&copy; 2026 My Website | <em>Oya! dey wif me!!</em></small></p>
+  </footer>
+</body>
+</html>
